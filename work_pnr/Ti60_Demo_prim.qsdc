@@ -1,0 +1,41 @@
+
+9
+dsi_byteclk_i‚º*
+dsi_byteclk_iINPAD0Jn JF 
+<
+dsi_txcclk_iÀ.¸ Ø(*
+dsi_txcclk_iINPAD0Jn JF 
+<
+dsi_serclk_iÀ.è ˆ*
+dsi_serclk_iINPAD0Jn JF 
+0
+	tdqss_clk¬*
+	tdqss_clkINPAD0Jn JF 
+.
+core_clkØ(*
+core_clkINPAD0Jn JF 
+,
+tac_clk¬*
+tac_clkINPAD0Jn JF 
+2
+twd_clk¬‹ ¡*
+twd_clkINPAD0Jn JF 
+,
+clk_sys±Q*
+clk_sysINPAD0Jn JF 
+0
+	clk_pixeli*
+	clk_pixelINPAD0Jn JF 
+>
+clk_pixel_10xÀ
+Ð ð*
+clk_pixel_10xINPAD0Jn JF 
+5
+clk_lvds_1xá¢*
+clk_lvds_1xINPAD0Jn JF 
+:
+clk_lvds_7x è ¸*
+clk_lvds_7xINPAD0Jn JF 
+-
+clk_27m¤è*
+clk_27mINPAD0Jn JF 
